@@ -16,5 +16,5 @@ const view = ({ xa: { context }, ...attrs }, children) => (
 atto(view, document.getElementById("app"))()
 ```
 
-<iframe height='265' scrolling='no' title='counter by xatto' src='//codepen.io/atomita/embed/PaYmVa/?height=265&theme-id=light&default-tab=js,result&embed-version=2' frameborder='no' allowtransparency='true' allowfullscreen='true' style='width: 100%;'>See the Pen <a href='https://codepen.io/atomita/pen/PaYmVa/'>counter by xatto</a> by atomita (<a href='https://codepen.io/atomita'>@atomita</a>) on <a href='https://codepen.io'>CodePen</a>.
-</iframe>
+<p data-height="265" data-theme-id="light" data-slug-hash="PaYmVa" data-default-tab="js,result" data-user="atomita" data-embed-version="2" data-pen-title="counter by xatto" class="codepen">See the Pen <a href="https://codepen.io/atomita/pen/PaYmVa/">counter by xatto</a> by atomita (<a href="https://codepen.io/atomita">@atomita</a>) on <a href="https://codepen.io">CodePen</a>.</p>
+<script async src="https://static.codepen.io/assets/embed/ei.js"></script>
