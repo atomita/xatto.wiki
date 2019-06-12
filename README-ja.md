@@ -153,8 +153,8 @@ atto(Parent, document.getElementById("app"))({
 
 1. `context`
 2. `{ ...extra, ...detail, dispatch }`
-    - `detail`は[CustomEvent.detail](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent/detail)です
-    - `dispatch`は[CustomEvent](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent)を発行するための関数です
+  - `detail`は[CustomEvent.detail](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent/detail)です
+  - `dispatch`は[CustomEvent](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent)を発行するための関数です
 3. `props`
 4. [event](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 
