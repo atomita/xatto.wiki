@@ -152,11 +152,11 @@ atto(Parent, document.getElementById("app"))({
 イベントハンドラの引数:
 
 1. `context`
-2. `{ ...extra, ...detail, dispatch }`
-  - `detail`は[CustomEvent.detail](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent/detail)です
-  - `dispatch`は[CustomEvent](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent)を発行するための関数です
-3. `props`
-4. [event](https://developer.mozilla.org/en-US/docs/Web/API/Event)
+1. `{ ...extra, ...detail, dispatch }`
+  - `detail`は[CustomEvent.detail](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent/detail)です
+  - `dispatch`は[CustomEvent](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent)を発行するための関数です
+1. `props`
+1. [event](https://developer.mozilla.org/en-US/docs/Web/API/Event)
 
 
 #### ライフサイクルイベント
