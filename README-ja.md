@@ -1,7 +1,7 @@
 # xatto
 
 xattoはVirtualDOMを使用した機能とコンテキストに基づくビューレイヤライブラリです。  
-これは[jorgebucaran / superfine]（https://github.com/jorgebucaran/superfine）からフォークすることによって開発されています。
+これは[jorgebucaran/superfine](https://github.com/jorgebucaran/superfine)をフォークして開発されています。
 
 ## Getting Started
 
