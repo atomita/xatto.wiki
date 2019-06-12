@@ -34,7 +34,7 @@ atto(Component, document.getElementById("app"))({
 
 ## Installation
 
-xattoは[npm](https://www.npmjs.com/)でパッケージとして入手できます。
+`xatto`は[npm](https://www.npmjs.com/)でパッケージとして入手できます。
 
 ```sh
 npm install xatto
@@ -66,13 +66,13 @@ npm run serve
 
 ## 概要
 
-### context
+### `context`
 
 `context`は、コンポーネントを記述するJavaScriptオブジェクトです。  
 実行中にコンポーネント内を移動する動的データで構成されています。  
 `context`を変更するには、`mutate`関数(またはコンポーネント内のイベントハンドラ)を使用する必要があります。
 
-### mutate関数
+### `mutate`関数
 
 それは`xatto.atto`によって返される関数です。
 
@@ -81,7 +81,7 @@ npm run serve
 
 ###コンポーネント
 
-コンポーネントは仕様を仮想DOMと呼ばれる単純なJavaScriptオブジェクトの形式で返し、それに応じてxattoは実際のDOMを更新します。  
+コンポーネントは仕様を仮想DOMと呼ばれる単純なJavaScriptオブジェクトの形式で返し、それに応じて`xatto`は実際のDOMを更新します。  
 `context`が変わるたびにコンポーネントが呼び出されるので、新しいコンテキストに基づいてDOMの外観を指定できます。
 
 `context`は3番目の引数で参照できます。
@@ -165,7 +165,7 @@ atto(Parent, document.getElementById("app"))({
 アニメーション、データの取得、サードパーティのライブラリラッピング、リソースのクリーンアップなどに使用できます。
 
 ##### oncreate
-このイベントは、要素が作成されてDOMに添付された後に発生します。
+このイベントは、要素が作成されてDOMにアタッチされた後に発生します。
 
 ##### onupdate
 このイベントは、要素の属性を更新するたびに発生します。
