@@ -8,8 +8,8 @@ xattoはVirtualDOMを使用した機能とコンテキストに基づくビュ�
 > 注：このドキュメントの例では、[Babel](https://babeljs.io/)や[TypeScript](https://www.typescriptlang.org/)などのJavaScriptコンパイラ、JSX（TSX）transpiler、および[Parcel](https://parceljs.org/)や[Webpack](https://webpack.js.org/)などのモジュールバンドルを使用していることを前提としています。
 
 `xatto`の主なAPIは2つです。  
-一つは`xatto.x`です。これは新しい仮想DOMノードツリーを返します。  
-もう一つは`xatto.atto`です。指定されたDOM要素内のコンポーネントをマウント(または更新)する関数を返します。 (`mutate`関数)
+1つは`xatto.x`です。これは新しい仮想DOMノードツリーを返します。  
+もう1つは`xatto.atto`です。指定されたDOM要素内のコンポーネントをマウント(または更新)する関数を返します。 (`mutate`関数)
 
 例：増加または減少させることができるカウンタ
 
